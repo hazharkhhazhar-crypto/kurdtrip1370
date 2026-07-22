@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>KurdTrip • گەشتیاری کوردستان • سفر به کردستان</title>
+    <meta name="description" content="KurdTrip — the complete travel guide to Greater Kurdistan: 98 cities across Iraq, Iran, Turkey & Syria. Hotels, restaurants, attractions, an AI travel assistant, offline maps and more, in 9 languages." />
+    <meta name="keywords" content="Kurdistan travel, Erbil, Sulaymaniyah, Duhok, Van, Diyarbakir, Sanandaj, Mahabad, Kurdish tourism, گەشتیاری کوردستان, سفر به کردستان" />
+    <meta name="author" content="Hazhar Khezri" />
+
+    <!-- Open Graph / Social Sharing Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KurdTrip • گەشتیاری کوردستان" />
+    <meta property="og:description" content="The complete travel guide to Greater Kurdistan — 98 cities, hotels, attractions, an AI travel assistant and more, in 9 languages." />
+    <meta property="og:image" content="/icon-512.png" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="KurdTrip • گەشتیاری کوردستان" />
+    <meta name="twitter:description" content="The complete travel guide to Greater Kurdistan — 98 cities, hotels, attractions, an AI travel assistant and more, in 9 languages." />
+    <meta name="twitter:image" content="/icon-512.png" />
+    
+    <!-- PWA & Native App Store Metadata -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#1F8A3D" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KurdTrip" />
+    <link rel="icon" type="image/png" href="/icon-512.png" />
+    <link rel="apple-touch-icon" href="/icon-512.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased font-sans selection:bg-emerald-500 selection:text-white overscroll-none">
+    <div id="root">
+      <div id="initial-splash" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F8F9FA;">
+        <div style="width:64px;height:64px;border-radius:20px;background:linear-gradient(135deg,#059669,#0f766e);display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 8px 24px rgba(5,150,105,.25);">☀️</div>
+        <div style="font-weight:800;font-size:18px;color:#0f172a;">KurdTrip</div>
+        <div style="width:28px;height:28px;border:3px solid #d1fae5;border-top-color:#059669;border-radius:50%;animation:kt-spin 0.8s linear infinite;"></div>
+      </div>
+    </div>
+    <style>@keyframes kt-spin{to{transform:rotate(360deg)}}</style>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // ثبت Service Worker برای حالت آفلاین
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
